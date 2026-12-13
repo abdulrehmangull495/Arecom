@@ -12,7 +12,6 @@ const Signin = () => {
 
   const handlesubmit = (e) => {
     e.preventDefault();
-
     let isValid = true;
     if (email === "") {
       setEmailError("Email is required");
@@ -32,7 +31,6 @@ const Signin = () => {
     } else {
       setPasswordError("");
     }
-
     if (isValid) {
       alert("form submited");
       setEmail("");
@@ -46,8 +44,7 @@ const Signin = () => {
           className="leftsignupside"
           initial={{ opacity: 0, x: -150 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8 }}
-        >
+          transition={{ duration: 0.8 }}>
           <img
             className="leftsignupsideimg"
             src="blackclassicshirt.png"

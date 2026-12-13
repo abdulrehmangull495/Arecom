@@ -105,5 +105,4 @@ const Mycheckout = () => {
     </>
   )
 }
-
 export default Mycheckout

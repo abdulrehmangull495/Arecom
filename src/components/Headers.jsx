@@ -2,7 +2,6 @@ import { NavLink } from "react-router-dom";
 import { useState } from "react";
 import { useCart } from "./Cartcontext";
 import "./header.css";
-
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const handleLinkClick = () => setMenuOpen(false);
@@ -69,7 +68,6 @@ const Header = () => {
      {/* <button className="mic-btn">
     🎤
   </button> */}
-
     <NavLink to="/Signup" className="signup-btn" onClick={handleLinkClick}>
       Sign Up
     </NavLink>

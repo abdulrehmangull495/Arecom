@@ -22,7 +22,6 @@ const Resend = () => {
     <input type="text" placeholder="Confirm New Password" />
   </div>
 </div>
-
       <div className="createbtn">
   <button className='createaccount'>Submit</button>
 </div>

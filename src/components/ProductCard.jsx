@@ -27,5 +27,4 @@ const ProductCard = ({ image, alt, title, price, className, onAddToCart }) => {
     </div>
   );
 };
-
 export default ProductCard;

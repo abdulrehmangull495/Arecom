@@ -114,7 +114,6 @@ const Home = () => {
           </div>
         </div>
         <motion.div className="logosection">
-          
           <motion.div
             className="logosection"
             animate={{
@@ -125,8 +124,7 @@ const Home = () => {
               repeat: Infinity,
               repeatType: "loop",
               ease: "linear",
-            }}
-          >
+            }}>
             <img src="chanellogo.png" alt="chanellogo" />
             <img src="louislogo.png" alt="louislogo" />
             <img src="pradalogo.png" alt="pradalogo" />
